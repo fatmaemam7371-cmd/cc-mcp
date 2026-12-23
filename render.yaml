@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: cc-mcp
+    runtime: docker
+    plan: free
+    envVars:
+      - key: CC_EMAIL
+        sync: false
+      - key: CC_PASSWORD
+        sync: false
+      - key: MCP_AUTH_TOKEN
+        generateValue: true
+      - key: CC_LOGIN_URL
+        value: https://cc.gov.eg/login
