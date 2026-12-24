@@ -1,4 +1,3 @@
-mcp>=2.4,<3
+fastmcp
 httpx
-uvicorn
 beautifulsoup4
